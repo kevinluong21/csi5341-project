@@ -44,6 +44,12 @@ PATHS = [
         "treenet_wire_inference",
         "PointWireDiffTSTreenet3d",
     ),
+    (
+        "vessel_treenet",
+        "vessel",
+        "treenet_vessel_inference",
+        "point_vessel_treenet3d_scale_values.csv",
+    ),
 ]
 
 def runner_vessel(pred_dir, data_root, scale_csv):
